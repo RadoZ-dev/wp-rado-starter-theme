@@ -4,11 +4,10 @@
  *
  * @link https://developer.wordpress.org/themes/basics/template-hierarchy/
  *
- * @package _s
+ * @package rado
  */
 
 use RadoTheme\ThemeSettings\TemplateTags;
-
 ?>
 
 <article id="post-<?php the_ID(); ?>" <?php post_class(); ?>>
@@ -21,13 +20,10 @@ use RadoTheme\ThemeSettings\TemplateTags;
 	<div class="entry-content">
 		<?php
 		the_content();
-
-		wp_link_pages(
-			array(
-				'before' => '<div class="page-links">' . esc_html__( 'Pages:', 'rado' ),
-				'after'  => '</div>',
-			)
-		);
+		wp_link_pages( array(
+			'before' => '<div class="page-links">' . esc_html__( 'Pages:', 'rado' ),
+			'after'  => '</div>',
+		) );
 		?>
 	</div><!-- .entry-content -->
 
@@ -36,15 +32,7 @@ use RadoTheme\ThemeSettings\TemplateTags;
 			<?php
 			edit_post_link(
 				sprintf(
-					wp_kses(
-						/* translators: %s: Name of current post. Only visible to screen readers */
-						__( 'Edit <span class="screen-reader-text">%s</span>', 'rado' ),
-						array(
-							'span' => array(
-								'class' => array(),
-							),
-						)
-					),
+					wp_kses( __( 'Edit <span class="screen-reader-text">%s</span>', 'rado' ), array( 'span' => array( 'class' => array() ) ) ),
 					wp_kses_post( get_the_title() )
 				),
 				'<span class="edit-link">',

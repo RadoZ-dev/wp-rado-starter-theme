@@ -23,13 +23,14 @@ class ThemeSetup
         add_theme_support( 'automatic-feed-links' );
         add_theme_support( 'title-tag' );
         add_theme_support( 'post-thumbnails' );
-    
+
         register_nav_menus(
             array(
-                'menu-1' => esc_html__( 'Primary', 'rado' ),
+                'menu-1'   => esc_html__( 'Primary', 'rado' ),
+                'footer-1' => esc_html__( 'Footer', 'rado' ),
             )
         );
-    
+
         add_theme_support(
             'html5',
             array(
@@ -42,7 +43,7 @@ class ThemeSetup
                 'script',
             )
         );
-    
+
         add_theme_support(
             'custom-background',
             apply_filters(
@@ -53,9 +54,9 @@ class ThemeSetup
                 )
             )
         );
-    
+
         add_theme_support( 'customize-selective-refresh-widgets' );
-    
+
         add_theme_support(
             'custom-logo',
             array(
@@ -65,6 +66,13 @@ class ThemeSetup
                 'flex-height' => true,
             )
         );
+
+        // Block editor (Gutenberg) support
+        add_theme_support( 'wp-block-styles' );
+        add_theme_support( 'align-wide' );
+        add_theme_support( 'editor-styles' );
+        add_editor_style( 'assets/public/dist/css/theme.min.css' );
+        add_theme_support( 'responsive-embeds' );
     }
 
     public function rado_content_width() {

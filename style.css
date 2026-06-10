@@ -1,22 +1,15 @@
 /*
-Theme Name: Rado Starter Theme
-Theme URI: https://github.com/RadoZ-dev/wp-rado-starter-theme
-Author: Radoslav Zdravkovic
-Version: 1.0
-Text Domain: rado-starter-theme
-Tested up to: 5.9
-Requires PHP: 5.6
-License: GNU General Public License v2 or later
-License URI: LICENSE
-Text Domain: rado-theme
-Tags: custom-background, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready
-
-This theme, like WordPress, is licensed under the GPL.
-Use it to make something cool, have fun, and share what you've learned.
-
-rado-theme is based on Underscores https://underscores.me/, (C) 2012-2020 Automattic, Inc.
-Underscores is distributed under the terms of the GNU GPL v2 or later.
-
-Normalizing styles have been helped along thanks to the fine work of
-Nicolas Gallagher and Jonathan Neal https://necolas.github.io/normalize.css/
+Theme Name:  Rado Theme
+Theme URI:   https://github.com/RadoZ-dev/wp-rado-theme
+Author:      Radoslav Zdravkovic
+Author URI:  https://github.com/RadoZ-dev
+Description: Modern WordPress starter theme built with Vite, Tailwind CSS and ACF Blocks.
+Version:     2.0.0
+Requires at least: 6.3
+Requires PHP: 8.0
+Tested up to: 6.5
+Text Domain: rado
+License:     GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Tags: custom-background, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready, block-styles, wide-blocks
 */
