@@ -36,11 +36,14 @@ Features:
 * `npm run build` — production build (minified, no sourcemaps)
 * `npm run watch` — watch mode, rebuilds on file save
 
-== Adding ACF Blocks ==
+== Adding Blocks ==
 
-Register blocks in src/ACF/ACFRegisterBlocks.php, then create
-templates in template-parts/blocks/. Use Tailwind classes freely —
-the content glob in tailwind.config.js scans all PHP files automatically.
+Create a folder in blocks/ with a block.json (and optionally an
+index.js editor script and render.php template) — it is registered
+automatically on init. Run `npm run build:blocks` to bundle editor
+scripts. For ACF-powered blocks, point the render template at a file
+in template-parts/blocks/. Use Tailwind classes freely — the content
+glob in tailwind.config.js scans all PHP files automatically.
 
 == Changelog ==
 
