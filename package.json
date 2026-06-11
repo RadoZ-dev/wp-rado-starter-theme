@@ -6,7 +6,11 @@
   "scripts": {
     "dev": "vite build --mode development",
     "build": "vite build",
-    "watch": "vite build --mode development --watch"
+    "watch": "vite build --mode development --watch",
+    "dev:blocks": "vite build --config vite.blocks.config.js --mode development",
+    "build:blocks": "vite build --config vite.blocks.config.js",
+    "watch:blocks": "vite build --config vite.blocks.config.js --mode development --watch",
+    "build:all": "npm run build && npm run build:blocks"
   },
   "keywords": [],
   "author": "Radoslav Zdravkovic",
@@ -16,6 +20,6 @@
     "postcss": "^8.4.38",
     "sass": "^1.77.0",
     "tailwindcss": "^3.4.4",
-    "vite": "^5.3.1"
+    "vite": "^5.4.21"
   }
 }
