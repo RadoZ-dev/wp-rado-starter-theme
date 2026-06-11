@@ -21,7 +21,7 @@
 					)
 				);
 				?>
-				<span class="copyright">&copy; <?php echo esc_html( date( 'Y' ) ); ?> <?php bloginfo( 'name' ); ?></span>
+				<span class="copyright">&copy; <?php echo esc_html( wp_date( 'Y' ) ); ?> <?php echo esc_html( get_bloginfo( 'name' ) ); ?></span>
 			</div><!-- .site-info -->
 		</div>
 	</footer><!-- #colophon -->
