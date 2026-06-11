@@ -21,7 +21,7 @@ use RadoTheme\ThemeSettings\TemplateTags;
 		<?php
 		the_content();
 		wp_link_pages( array(
-			'before' => '<div class="page-links">' . esc_html__( 'Pages:', 'rado' ),
+			'before' => '<div class="page-links">' . esc_html__( 'Pages:', 'wp-rado-theme' ),
 			'after'  => '</div>',
 		) );
 		?>
@@ -32,7 +32,7 @@ use RadoTheme\ThemeSettings\TemplateTags;
 			<?php
 			edit_post_link(
 				sprintf(
-					wp_kses( __( 'Edit <span class="screen-reader-text">%s</span>', 'rado' ), array( 'span' => array( 'class' => array() ) ) ),
+					wp_kses( __( 'Edit <span class="screen-reader-text">%s</span>', 'wp-rado-theme' ), array( 'span' => array( 'class' => array() ) ) ),
 					wp_kses_post( get_the_title() )
 				),
 				'<span class="edit-link">',

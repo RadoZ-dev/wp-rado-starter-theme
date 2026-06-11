@@ -22,12 +22,12 @@ if ( post_password_required() ) {
 				$rado_comment_count = get_comments_number();
 				if ( '1' === $rado_comment_count ) {
 					printf(
-						esc_html__( 'One thought on &ldquo;%1$s&rdquo;', 'rado' ),
+						esc_html__( 'One thought on &ldquo;%1$s&rdquo;', 'wp-rado-theme' ),
 						'<span>' . wp_kses_post( get_the_title() ) . '</span>'
 					);
 				} else {
 					printf(
-						esc_html( _nx( '%1$s thought on &ldquo;%2$s&rdquo;', '%1$s thoughts on &ldquo;%2$s&rdquo;', $rado_comment_count, 'comments title', 'rado' ) ),
+						esc_html( _nx( '%1$s thought on &ldquo;%2$s&rdquo;', '%1$s thoughts on &ldquo;%2$s&rdquo;', $rado_comment_count, 'comments title', 'wp-rado-theme' ) ),
 						number_format_i18n( $rado_comment_count ),
 						'<span>' . wp_kses_post( get_the_title() ) . '</span>'
 					);
@@ -45,7 +45,7 @@ if ( post_password_required() ) {
 			the_comments_navigation();
 			if ( ! comments_open() ) :
 				?>
-				<p class="no-comments"><?php esc_html_e( 'Comments are closed.', 'rado' ); ?></p>
+				<p class="no-comments"><?php esc_html_e( 'Comments are closed.', 'wp-rado-theme' ); ?></p>
 				<?php
 			endif;
 		 endif;

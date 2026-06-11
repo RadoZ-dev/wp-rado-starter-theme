@@ -36,12 +36,12 @@ use RadoTheme\ThemeSettings\TemplateTags;
 		<?php
 		the_content(
 			sprintf(
-				wp_kses( __( 'Continue reading<span class="screen-reader-text"> "%s"</span>', 'rado' ), array( 'span' => array( 'class' => array() ) ) ),
+				wp_kses( __( 'Continue reading<span class="screen-reader-text"> "%s"</span>', 'wp-rado-theme' ), array( 'span' => array( 'class' => array() ) ) ),
 				wp_kses_post( get_the_title() )
 			)
 		);
 		wp_link_pages( array(
-			'before' => '<div class="page-links">' . esc_html__( 'Pages:', 'rado' ),
+			'before' => '<div class="page-links">' . esc_html__( 'Pages:', 'wp-rado-theme' ),
 			'after'  => '</div>',
 		) );
 		?>
