@@ -4,8 +4,10 @@ export default {
     "./*.php",
     "./template-parts/**/*.php",
     "./src/**/*.php",
+    "./blocks/**/*.{php,js,jsx}",
     "./assets/public/src/js/**/*.js",
     "!./vendor/**",
+    "!./blocks/**/build/**",
   ],
   theme: {
     extend: {},
