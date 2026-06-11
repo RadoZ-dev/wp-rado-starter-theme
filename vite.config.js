@@ -16,7 +16,7 @@ export default defineConfig(({ mode }) => {
       rollupOptions: {
         input: {
           theme: resolve(__dirname, "assets/public/src/js/default.js"),
-          admin: resolve(__dirname, "assets/admin/src/scss/theme-admin.scss"),
+          "theme-admin": resolve(__dirname, "assets/admin/src/scss/theme-admin.scss"),
         },
         output: {
           entryFileNames: "js/[name].min.js",

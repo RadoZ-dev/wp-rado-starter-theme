@@ -10,7 +10,7 @@ class Enqueue
 {
     use Singleton;
 
-    public function __construct()
+    private function __construct()
     {
         add_action('wp_enqueue_scripts',    [$this, 'themeEnqueueStyles']);
         add_action('admin_enqueue_scripts', [$this, 'adminEnqueueStyles']);
@@ -19,41 +19,29 @@ class Enqueue
 
     public function themeEnqueueStyles()
     {
-        $theme   = wp_get_theme();
-        $version = $theme->get( 'Version' );
-
-        $cssFile = get_stylesheet_directory() . '/assets/public/dist/css/theme.min.css';
-        $jsFile  = get_stylesheet_directory() . '/assets/public/dist/js/theme.min.js';
-
-        $cssVersion = file_exists( $cssFile ) ? $version . '.' . filemtime( $cssFile ) : $version;
-        $jsVersion  = file_exists( $jsFile )  ? $version . '.' . filemtime( $jsFile )  : $version;
-
         wp_enqueue_style(
             'rado-theme-styles',
             get_stylesheet_directory_uri() . '/assets/public/dist/css/theme.min.css',
             [],
-            $cssVersion
+            $this->assetVersion( '/assets/public/dist/css/theme.min.css' )
         );
 
         wp_enqueue_script(
             'rado-theme-scripts',
             get_stylesheet_directory_uri() . '/assets/public/dist/js/theme.min.js',
             [],
-            $jsVersion,
+            $this->assetVersion( '/assets/public/dist/js/theme.min.js' ),
             true
         );
     }
 
     public function adminEnqueueStyles()
     {
-        $adminFile    = get_stylesheet_directory() . '/assets/admin/dist/css/theme-admin.min.css';
-        $adminVersion = file_exists( $adminFile ) ? filemtime( $adminFile ) : '1';
-
         wp_enqueue_style(
             'rado-admin-styles',
-            get_stylesheet_directory_uri() . '/assets/admin/dist/css/theme-admin.min.css',
+            get_stylesheet_directory_uri() . '/assets/public/dist/css/theme-admin.min.css',
             [],
-            $adminVersion
+            $this->assetVersion( '/assets/public/dist/css/theme-admin.min.css' )
         );
     }
 
@@ -67,14 +55,22 @@ class Enqueue
             return;
         }
 
-        $cssFile    = get_stylesheet_directory() . '/assets/public/dist/css/theme.min.css';
-        $cssVersion = file_exists( $cssFile ) ? filemtime( $cssFile ) : '1';
-
         wp_enqueue_style(
             'rado-editor-styles',
             get_stylesheet_directory_uri() . '/assets/public/dist/css/theme.min.css',
             [],
-            $cssVersion
+            $this->assetVersion( '/assets/public/dist/css/theme.min.css' )
         );
+    }
+
+    /**
+     * Cache-busting version string: theme version plus the file mtime,
+     * so a rebuild always invalidates browser caches.
+     */
+    private function assetVersion( string $relativePath ): string
+    {
+        $file = get_stylesheet_directory() . $relativePath;
+
+        return file_exists( $file ) ? RADO_VERSION . '.' . filemtime( $file ) : RADO_VERSION;
     }
 }
