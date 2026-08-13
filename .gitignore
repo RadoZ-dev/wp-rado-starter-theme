@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Composer dev packages (the runtime autoloader in vendor/ is committed;
+# new packages installed by `composer install` stay out of git)
+/vendor/bin/
+/vendor/squizlabs/
+/vendor/wp-coding-standards/
+/vendor/phpcsstandards/
+/vendor/phpcompatibility/
+/vendor/dealerdirect/
+
+# Build debris
+*.timestamp-*.mjs
+*.css.map
+*.js.map
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# PHPCS cache
+.phpcs.cache
+phpcs.xml

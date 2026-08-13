@@ -1,39 +1,25 @@
 {
   "name": "rado",
-  "version": "1.0.0",
-  "description": "[![Build Status](https://travis-ci.org/Automattic/_s.svg?branch=master)](https://travis-ci.org/Automattic/_s)",
-  "main": "Gruntfile.js",
+  "version": "2.0.0",
+  "description": "Rado WordPress starter theme - Vite + Tailwind CSS + ACF Blocks",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vite build --mode development",
+    "build": "vite build",
+    "watch": "vite build --mode development --watch",
+    "dev:blocks": "vite build --config vite.blocks.config.js --mode development",
+    "build:blocks": "vite build --config vite.blocks.config.js",
+    "watch:blocks": "vite build --config vite.blocks.config.js --mode development --watch",
+    "build:all": "npm run build && npm run build:blocks"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": "Radoslav Zdravkovic",
+  "license": "GPL-2.0-or-later",
   "devDependencies": {
-    "@babel/core": "^7.17.10",
-    "@babel/preset-env": "^7.17.10",
-    "@lodder/grunt-postcss": "^3.1.1",
-    "babelify": "^10.0.0",
-    "grunt-autoprefixer": "^3.0.4",
-    "grunt-browserify": "^6.0.0",
-    "grunt-contrib-uglify": "^5.2.1",
-    "grunt-contrib-watch": "^1.1.0",
-    "grunt-dart-sass": "^2.0.1",
-    "grunt-eslint": "^24.0.0",
-    "grunt-stylelint": "^0.17.0",
-    "grunt-terser": "^2.0.0",
-    "postcss": "^8.4.13",
-    "sass": "^1.51.0",
-    "stylelint": "^14.8.2",
-    "stylelint-config-recommended-scss": "^5.0.2",
-    "stylelint-config-standard": "^23.0.0"
-  },
-  "dependencies": {
-    "bootstrap": "^5.3.0-alpha3",
-    "core-js": "^3.22.5",
-    "grunt": "^1.6.1",
-    "gsap": "^3.10.4",
-    "postcss-sass": "^0.5.0",
-    "swiper": "^8.1.4"
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.38",
+    "sass": "^1.77.0",
+    "tailwindcss": "^3.4.4",
+    "vite": "^5.4.21"
   }
 }

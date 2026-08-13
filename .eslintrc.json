@@ -1,0 +1,21 @@
+{
+  "root": true,
+  "extends": "eslint:recommended",
+  "globals": {
+    "wp": "readonly"
+  },
+  "env": {
+    "browser": true,
+    "es2022": true
+  },
+  "parserOptions": {
+    "ecmaVersion": 2022,
+    "sourceType": "module"
+  },
+  "rules": {
+    "no-var": "error",
+    "prefer-const": "error",
+    "semi": ["error", "always"],
+    "indent": ["error", 2, { "SwitchCase": 1 }]
+  }
+}

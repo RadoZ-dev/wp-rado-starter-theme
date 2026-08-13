@@ -1,39 +1,57 @@
-=== _s ===
+=== Rado Theme ===
 
-Contributors: automattic
-Tags: custom-background, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready
+Contributors: zdravkovicradoslav
+Tags: custom-background, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready, block-styles, wide-blocks
 
-Requires at least: 4.5
-Tested up to: 5.4
-Requires PHP: 5.6
-Stable tag: 1.0.0
+Requires at least: 6.3
+Tested up to: 6.5
+Requires PHP: 8.0
+Stable tag: 2.0.0
 License: GNU General Public License v2 or later
-License URI: LICENSE
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-A starter theme called _s, or underscores.
+Modern WordPress starter theme built with Vite, Tailwind CSS, and ACF Blocks.
 
 == Description ==
 
-Hi. I'm a starter theme called _s, or underscores, if you like. I'm a theme meant for hacking so don't use me as a Parent Theme. Instead try turning me into the next, most awesome, WordPress theme out there. That's what I'm here for.
+Rado Theme is a modern, hybrid WordPress starter theme for professional projects.
+
+Features:
+* Vite build system (fast dev/watch/build with HMR-ready setup)
+* Tailwind CSS — utility-first styling, zero unused CSS in production
+* ACF Blocks — PHP-rendered Gutenberg blocks styled with Tailwind
+* Gutenberg block editor support (wide alignment, editor styles, theme.json)
+* PSR-4 autoloaded PHP classes (Composer)
+* ACF Options Page integration
 
 == Installation ==
 
-1. In your admin panel, go to Appearance > Themes and click the Add New button.
-2. Click Upload Theme and Choose File, then select the theme's .zip file. Click Install Now.
-3. Click Activate to use your new theme right away.
+1. Upload the theme folder to /wp-content/themes/
+2. Run `npm install` then `npm run build` inside the theme folder
+3. Activate the theme in Appearance > Themes
 
-== Frequently Asked Questions ==
+== Build Commands ==
 
-= Does this theme support any plugins? =
+* `npm run dev`   — development build (sourcemaps, unminified)
+* `npm run build` — production build (minified, no sourcemaps)
+* `npm run watch` — watch mode, rebuilds on file save
 
-_s includes support for WooCommerce and for Infinite Scroll in Jetpack.
+== Adding Blocks ==
+
+Create a folder in blocks/ with a block.json (and optionally an
+index.js editor script and render.php template) — it is registered
+automatically on init. Run `npm run build:blocks` to bundle editor
+scripts. For ACF-powered blocks, point the render template at a file
+in template-parts/blocks/. Use Tailwind classes freely — the content
+glob in tailwind.config.js scans all PHP files automatically.
 
 == Changelog ==
 
-= 1.0 - May 12 2015 =
-* Initial release
+= 2.0.0 =
+* Replaced Grunt with Vite
+* Replaced Bootstrap with Tailwind CSS
+* Added theme.json and full Gutenberg block editor support
+* Cleaned up all _s / Underscores dependencies
 
-== Credits ==
-
-* Based on Underscores https://underscores.me/, (C) 2012-2020 Automattic, Inc., [GPLv2 or later](https://www.gnu.org/licenses/gpl-2.0.html)
-* normalize.css https://necolas.github.io/normalize.css/, (C) 2012-2018 Nicolas Gallagher and Jonathan Neal, [MIT](https://opensource.org/licenses/MIT)
+= 1.0.0 =
+* Initial release based on Underscores starter theme

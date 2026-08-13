@@ -1,0 +1,79 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 2,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "custom": true,
+      "customDuotone": false,
+      "customGradient": true,
+      "defaultDuotone": false,
+      "defaultGradients": false,
+      "defaultPalette": false,
+      "palette": [
+        {
+          "slug": "primary",
+          "color": "#2563eb",
+          "name": "Primary"
+        },
+        {
+          "slug": "primary-dark",
+          "color": "#1d4ed8",
+          "name": "Primary Dark"
+        },
+        {
+          "slug": "secondary",
+          "color": "#64748b",
+          "name": "Secondary"
+        },
+        {
+          "slug": "foreground",
+          "color": "#111827",
+          "name": "Foreground"
+        },
+        {
+          "slug": "background",
+          "color": "#ffffff",
+          "name": "Background"
+        },
+        {
+          "slug": "muted",
+          "color": "#f3f4f6",
+          "name": "Muted"
+        }
+      ]
+    },
+    "typography": {
+      "customFontSize": true,
+      "defaultFontSizes": false,
+      "fontSizes": [
+        { "slug": "sm",   "size": "0.875rem", "name": "Small"        },
+        { "slug": "base", "size": "1rem",     "name": "Base"         },
+        { "slug": "lg",   "size": "1.125rem", "name": "Large"        },
+        { "slug": "xl",   "size": "1.25rem",  "name": "Extra Large"  },
+        { "slug": "2xl",  "size": "1.5rem",   "name": "2XL"          },
+        { "slug": "3xl",  "size": "1.875rem", "name": "3XL"          },
+        { "slug": "4xl",  "size": "2.25rem",  "name": "4XL"          },
+        { "slug": "5xl",  "size": "3rem",     "name": "5XL"          }
+      ]
+    },
+    "spacing": {
+      "customSpacingSize": true,
+      "units": ["px", "%", "em", "rem", "vw", "vh"]
+    },
+    "layout": {
+      "contentSize": "768px",
+      "wideSize":    "1200px"
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#ffffff",
+      "text": "#111827"
+    },
+    "typography": {
+      "fontSize": "1rem",
+      "lineHeight": "1.6"
+    }
+  }
+}

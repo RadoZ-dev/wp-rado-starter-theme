@@ -1,16 +1,28 @@
 {
     "name": "rado/rado-starter-theme",
     "description": "Rado starter theme",
+    "license": "GPL-2.0-or-later",
     "authors": [
       {
         "name": "Radoslav Zdravkovic",
         "email": "zdravkovicradoslav@gmail.com"
       }
     ],
+    "require": {
+        "php": ">=8.0"
+    },
+    "require-dev": {
+        "wp-coding-standards/wpcs": "^3.1",
+        "phpcompatibility/phpcompatibility-wp": "^2.1"
+    },
     "autoload": {
       "psr-4": {
         "RadoTheme\\": "src/"
       }
+    },
+    "scripts": {
+        "lint": "phpcs",
+        "lint:fix": "phpcbf"
     },
     "config": {
         "allow-plugins": {
